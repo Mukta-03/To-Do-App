@@ -1,0 +1,252 @@
+body {
+    background: url("bg2.webp") no-repeat center center/cover;
+    min-height: 97vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    margin-top: 40px;
+    margin-bottom: 40px;
+    backdrop-filter: blur(6px);
+    /* m-height: 85vh; */
+    height: auto;
+    width: 38vw;
+    border: none;
+    background-image: linear-gradient(180deg, rgba(2, 59, 35, 0.3), rgba(9, 9, 9, 0.5));
+    /* background-color: rgba(2, 59, 35, 0.3); */
+    border-radius: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    font-family: serif;
+    font-size: 40px;
+    text-align: center;
+    color: rgb(255, 255, 255)
+}
+
+.input-area {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.task {
+    padding-left: 20px;
+    height: 50px;
+    width: 350px;
+    border: none;
+    border-radius: 40px;
+    background-color: rgba(0, 0, 0, 0.3);
+    font-size: 1.2rem;
+    outline: none;
+    color: rgb(240, 239, 239);
+}
+
+::placeholder {
+    color: rgb(158, 157, 157)
+}
+
+.add {
+    height: 50px;
+    width: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(0, 0, 0, 0.3);
+    font-size: 1.2rem;
+    color: white;
+    outline: none;
+    cursor:pointer;
+}
+
+.add:hover {
+    background: rgb(221, 152, 3);
+    transform: scale(1.1);
+}
+
+.add:active {
+    /* background-color: rgb(204, 33, 62); */
+    background: rgb(221, 152, 3);
+    transform: translateX(10px);
+}
+
+.img {
+    /* height:250px; */
+    margin-right: 35px;
+    margin-top:10px;
+    margin-bottom: 10px;
+    opacity: 0.7;
+}
+
+.to-do-list {
+    margin-top: 0px;
+    margin-bottom: 0px;
+    margin-left: 10px;
+    /* min-height: 60vh; */
+    height:auto;
+    width: 30vw;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.task-list{
+    list-style: none;
+}
+
+.main{
+     display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap:10px;
+    
+}
+
+    .li {
+    margin-bottom:10px;
+     margin-top:10px;
+    /* max-height: 45vh; */
+    height: auto;
+    width: 28vw;
+    border: none;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    /* to stick the items on top */
+    align-items: flex-start;
+    padding-top: 10px; 
+    padding-bottom: 10px;
+    border-radius: 40px;
+    background-color: rgba(0, 0, 0, 0.1);
+    font-size: 1.5rem;
+    color: rgb(182, 182, 182);
+    justify-content: space-between;
+    word-wrap: break-word;
+    margin-left:20px;
+
+}
+
+.part1 {
+    display: flex;
+    justify-content: center;
+    align-items:flex-start;
+    margin-left: 10px;
+    gap:10px;
+}
+
+.tasktext {
+    display: block;
+    width: 180px;
+    margin-top: 10px;
+}
+
+.chkbox{
+    height: 35px;
+    width: 35px;
+    border:solid 3px rgb(190, 127, 10);
+    appearance:none;
+    border-radius: 50%;
+    cursor:pointer;
+    
+}
+.chkbox:hover{
+ background-color: rgb(0, 128, 107,0.5);
+
+}
+.chkbox:checked::before{
+background-color: rgb(0, 128, 107,0.5);
+/* to make the tick symbol,as we set the appearance none */
+content:"\2713";
+color:white;
+font-size:1.4rem;
+display:flex;
+justify-content: center;
+align-items: center;
+border:none;
+border-radius: 50%;
+}
+
+.buttons {
+    margin-right: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap:10px;
+}
+
+.edit,.dlt {
+    height: 45px;
+    width: 45px;
+    border: none;
+    border-radius: 50%;
+    background-color: rgba(4, 173, 103, 0.3);
+    font-size: 1.2rem;
+    color: white;
+    outline: none;
+    cursor:pointer;
+}
+
+.edit:hover,.dlt:hover {
+    background: rgb(221, 152, 3);
+    transform: scale(1.1);
+}
+
+.edit:active,.dlt:active {
+    /* background-color: rgb(204, 33, 62); */
+    background: rgb(221, 152, 3);
+    transform: translateX(10px);
+}
+
+.completed{
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.disabled{
+    pointer-events: none;
+    background-color: rgba(3, 117, 70, 0.3);
+    color: rgb(161, 160, 160)
+}
+
+.reorder {
+    margin-top: 20px;
+    margin-right: 20px;
+    height: 45px;
+    width: 45px;
+    border: solid 2px rgb(255, 166, 0);
+    border-radius: 50%;
+    background-color: rgba(1, 29, 17, 0.3);
+    font-size: 1.2rem;
+    color:white;
+    outline: none;
+    cursor:grab;
+  
+}
+.reorder:hover {
+    transform: scale(1.1);
+}
+.reorder:active {
+    transform: translateX(8px) scale(1.0);
+}
+li.dragging {
+    opacity: 0.5;
+}
+
+svg{
+    height:30px;
+    width:30px;
+    fill:white;
+    display:block;
+    margin: 0 auto;
+
+}
